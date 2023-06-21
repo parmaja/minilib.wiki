@@ -1,3 +1,5 @@
+## Editing Delphi :Unable To Create Process ##
+
 Delphi cannot run program win64 when internet sharing service is running or WinNat etc, it returned error “Unable to create process”
 
 ICS, WinNat and some other app or services is block binding socket to port to some port from 63020 to 65535 or any range.
