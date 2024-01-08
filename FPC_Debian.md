@@ -7,12 +7,12 @@ Download source [trunk](http://downloads.freepascal.org/fpc/snapshot/trunk/sourc
 Extract in your home folder `/home/user/lab/programs/fpc/3.3/`
 Extract `fpc.zip` source file in your fpc folder `/home/user/lab/programs/fpc/3.3/src`
 
-Move this files to `/home/user/lab/programs/fpc/3.3/bin/`
+Move this files to bin folder `/home/user/lab/programs/fpc/3.3/bin/`
 
     /home/user/lab/programs/fpc/3.3/lib/libpas2jslib.so 
     /home/user/lab/programs/fpc/3.3/lib/fpc/3.3.1/ppcx64
 
-Move folders to `/home/zaher/lab/programs/fpc/3.3/`
+Move folders to fpc home folder `/home/user/lab/programs/fpc/3.3/`
 
     /home/user/lab/programs/fpc/3.3/lib/fpc/3.3.1/fpmkinst
     /home/user/lab/programs/fpc/3.3/lib/fpc/3.3.1/msg
@@ -20,7 +20,7 @@ Move folders to `/home/zaher/lab/programs/fpc/3.3/`
 
 Delete folder `/home/user/lab/programs/fpc/3.3/lib/`
 
-    /home/zaher/lab/programs/fpc/3.3/lib/fpc/lexyacc
+    /home/user/lab/programs/fpc/3.3/lib/fpc/lexyacc
 
 In folder `bin` run in terminal, to change mod to execute all files without extension, then create fpc.cfg file.
 
