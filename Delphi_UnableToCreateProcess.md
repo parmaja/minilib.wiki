@@ -13,7 +13,7 @@ netstat -an | find "LISTENING"
 netsh interface ipv4 show excludedportrange protocol=tcp```
 ```
 
-## Resolved##
+## Resolved ##
 
 Thanks to [David K.](https://stackoverflow.com/questions/19268908/unable-to-create-process-project1-exe-when-debugging-a-win64-apps-in-windo)
 
