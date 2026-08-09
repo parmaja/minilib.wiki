@@ -13,8 +13,19 @@ netstat -an | find "LISTENING"
 netsh interface ipv4 show excludedportrange protocol=tcp```
 ```
 
+## Resolved##
+
+Thanks to [David K.](https://stackoverflow.com/questions/19268908/unable-to-create-process-project1-exe-when-debugging-a-win64-apps-in-windo)
+
 To resolve the problem temporary you can stop the services that reserved it, or just stop and start
 
+* Go to Delphi Tools > Options > Environment Variables
+
+* In User System Overrides, change (or create new) `DBK_DEBUG_PORT` to 58765` or any port
+
+* Restart Delphi
+
+## Another solution ##
 ```
 net stop WinNAT
 net start WinNAT
@@ -32,3 +43,4 @@ To delete your reservation
 ```
 netsh int ipv4 delete excludedportrange protocol=tcp startport=64440 numberofports=10
 ```
+
